@@ -1,17 +1,17 @@
 /* KRISKO visual identity, loaded after the existing responsive layout. */
 :root {
-  --krisko-blue: #7053a5;
-  --krisko-ink: #0b0910;
-  --krisko-line: #70689430;
+  --krisko-blue: #6d28d9;
+  --krisko-ink: #08060d;
+  --krisko-line: #6c5b9b30;
   background: var(--krisko-ink);
 }
 body {
   background:
-    radial-gradient(ellipse at 92% 3%, #5043940d, transparent 34%),
+    radial-gradient(ellipse at 92% 3%, #482ba00d, transparent 34%),
     var(--krisko-ink);
 }
 .brand {gap:14px}
-.brand-logo {width:48px;height:48px;border-radius:0;filter:drop-shadow(0 0 10px #7053a51a)}
+.brand-logo {width:48px;height:48px;border-radius:0;filter:drop-shadow(0 0 10px #6d28d91a)}
 .brand .brand-name {font-size:27px;letter-spacing:.12em;font-weight:750}
 .brand .brand-name small {font-size:9px;letter-spacing:.16em;color:#bab8bd}
 .hero-copy {min-width:0}
@@ -21,28 +21,28 @@ body {
   padding-block:.06em .16em;
   margin-bottom:-.16em;
   line-height:1.15;
-  color:#9d8ac7;
-  background:linear-gradient(110deg,#9d8ac7,#7053a5);
+  color:#8b5cf6;
+  background:linear-gradient(110deg,#8b5cf6,#6d28d9);
   background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
 }
-.status-dot {background:#7053a5;box-shadow:0 0 16px #7053a5}
+.status-dot {background:#6d28d9;box-shadow:0 0 16px #6d28d9}
 .hero-showcase {
-  background:linear-gradient(145deg,#09070c,#0b0910) padding-box,
-    linear-gradient(135deg,#7f79ae66,#4c3e7120 50%,#7053a53d) border-box;
+  background:linear-gradient(145deg,#09070c,#08060d) padding-box,
+    linear-gradient(135deg,#7a69b666,#472f7920 50%,#6d28d93d) border-box;
   box-shadow:0 24px 60px #0006;
   transform:none;
 }
 .action-button,.showcase-tabs button.action-button {
-  background:linear-gradient(120deg,#7053a5,#3d2c6a);
-  border-color:#7f70a880;box-shadow:0 4px 16px #7053a51a;
+  background:linear-gradient(120deg,#6d28d9,#371973);
+  border-color:#795fb080;box-shadow:0 4px 16px #6d28d91a;
 }
-.showcase-tabs button.action-button {background:#0b090e;border-color:#7466983d;box-shadow:none;color:#d7d5da}
+.showcase-tabs button.action-button {background:#0b090e;border-color:#6f57a03d;box-shadow:none;color:#d7d5da}
 .showcase-tabs button.action-button[aria-pressed=true] {
-  background:linear-gradient(120deg,#7053a5,#3d2c6a);border-color:#adabb0;
-  color:#fff;box-shadow:0 0 18px #7053a52b;
+  background:linear-gradient(120deg,#6d28d9,#371973);border-color:#adabb0;
+  color:#fff;box-shadow:0 0 18px #6d28d92b;
 }
 .showcase-label,.eyebrow {color:#b2b0b5}
-.concept-preview {box-shadow:0 16px 48px #0006,0 0 24px #7053a510}
+.concept-preview {box-shadow:0 16px 48px #0006,0 0 24px #6d28d910}
 .service-card,.meet-highlights article {
   border:1px solid var(--krisko-line);border-radius:16px;padding:30px;
   background:linear-gradient(145deg,#0a080d,#07050a);
@@ -52,23 +52,23 @@ body {
 .service-index {color:#b2b0b5}
 .quote-strip {border-color:var(--krisko-line);background:linear-gradient(110deg,#0c0a0f,#07050a);border-radius:16px}
 .contact-box {
-  border-color:#72639752;border-radius:20px;
-  background:radial-gradient(ellipse at 100% 0,#473d7326,transparent 65%),linear-gradient(125deg,#0b090e,#0b0910);
-  box-shadow:0 0 70px #7053a50a;
+  border-color:#6d539f52;border-radius:20px;
+  background:radial-gradient(ellipse at 100% 0,#422d7b26,transparent 65%),linear-gradient(125deg,#0b090e,#08060d);
+  box-shadow:0 0 70px #6d28d90a;
 }
 .company-subtitle {font-size:clamp(1rem,2vw,1.3rem);letter-spacing:.02em;line-height:1.6;max-width:560px}
 footer {align-items:center}
-.footer-brand {display:inline-flex;gap:12px;align-items:center;color:#f7f3fe}
+.footer-brand {display:inline-flex;gap:12px;align-items:center;color:#f6f0ff}
 .footer-brand>span {font-size:15px;font-weight:700;letter-spacing:.12em}
 .footer-brand small {display:block;font-size:11px;letter-spacing:0;font-weight:400;color:#a7a5aa;margin-top:5px;line-height:1.6}
 .social-link {display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#b9b7bc}
 @media(hover:hover) and (pointer:fine) {
   .action-button:hover,.showcase-tabs button.action-button:hover {
-    background:linear-gradient(120deg,#8065b5,#4d3a83);
-    box-shadow:0 10px 34px #7053a54d;
+    background:linear-gradient(120deg,#7c3aed,#46248e);
+    box-shadow:0 10px 34px #6d28d94d;
     animation:none;transform:translateY(-2px);
   }
-  .service-card:hover,.meet-highlights article:hover {border-color:#7f70a880;box-shadow:0 0 30px #7053a512}
+  .service-card:hover,.meet-highlights article:hover {border-color:#795fb080;box-shadow:0 0 30px #6d28d912}
   .more-projects.action-button:hover {background:#b7b5ba0a;box-shadow:none;transform:none}
 }
 @media(max-width:760px) {
@@ -95,7 +95,7 @@ header {border-bottom-color:#a7a5aa18}
   content:"";position:absolute;z-index:-1;pointer-events:none;
   top:36px;right:3%;width:min(76%,720px);height:220px;
   border-top:1px solid #838ad666;border-radius:50%;
-  background:radial-gradient(ellipse at 50% 0,#5a48a526,transparent 65%);
+  background:radial-gradient(ellipse at 50% 0,#512cb326,transparent 65%);
   transform:rotate(-18deg);
 }
 .hero h1 {line-height:1.12}
@@ -104,7 +104,7 @@ header {border-bottom-color:#a7a5aa18}
 .benefit-line {border-color:#a7a5aa1f}
 .concept-preview {
   background:linear-gradient(#07050a,#07050a) padding-box,
-    linear-gradient(135deg,#7c7a7f4d,#3e3a5724 55%,#70689430) border-box;
+    linear-gradient(135deg,#7c7a7f4d,#3b315b24 55%,#6c5b9b30) border-box;
 }
 .company-intro-layout {
   display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);
@@ -118,7 +118,7 @@ header {border-bottom-color:#a7a5aa18}
 .company-visual img {
   display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:contain;
   border:1px solid #84828733;border-radius:16px;
-  background:#0b0910;box-shadow:0 24px 64px #0006,0 0 40px #5d54a20a;
+  background:#08060d;box-shadow:0 24px 64px #0006,0 0 40px #553dae0a;
 }
 .company-visual figcaption {
   margin-top:14px;font-size:11px;letter-spacing:.08em;
@@ -129,7 +129,7 @@ header {border-bottom-color:#a7a5aa18}
 .founder-section {border-top-color:#a7a5aa1f}
 .contact-box {box-shadow:0 24px 60px #0003}
 .primary-button:focus-visible,.header-contact:focus-visible {
-  background:#463475;outline-color:#bbb9be;
+  background:#40217f;outline-color:#bbb9be;
 }
 @media(max-width:1000px) {
   .company-intro-layout {grid-template-columns:minmax(0,1fr);gap:32px}
@@ -148,10 +148,10 @@ header {border-bottom-color:#a7a5aa18}
 
 /* Shared palette: reference-black surfaces, neutral type and concentrated violet. */
 :root {
-  --krisko-blue:#7053a5;
-  --krisko-ink:#0b0910;
+  --krisko-blue:#6d28d9;
+  --krisko-ink:#08060d;
   --krisko-surface:#0c0b11;
-  --krisko-line:#34323e;
+  --krisko-line:#332e40;
   color:#f3f3f5;
   background:var(--krisko-ink);
 }
@@ -165,42 +165,42 @@ header {border-bottom-color:#a7a5aa18}
 .eyebrow,.showcase-label,.service-index,.meet-copy>.eyebrow,
 .company-subtitle,.brand .brand-name small {color:#bbb9c1}
 .hero h1 span {
-  color:#9d8ac7;
+  color:#8b5cf6;
   background:none;
   -webkit-text-fill-color:currentColor;
 }
 .projects-heading h2 span,.about-heading h2 span,
-.contact-copy h2 span,.meet-copy h1>span,.process-number {color:#9d8ac7}
+.contact-copy h2 span,.meet-copy h1>span,.process-number {color:#8b5cf6}
 .hero-showcase,.service-card,.meet-highlights article,.quote-strip,.contact-box {
   background:#0c0b11;
-  border-color:#34323e;
+  border-color:#332e40;
 }
 .hero-showcase {
-  border:1px solid #34323e;
-  background:linear-gradient(145deg,#0f0e16,#0b0910);
+  border:1px solid #332e40;
+  background:linear-gradient(145deg,#0f0e16,#08060d);
   box-shadow:0 24px 60px #0005;
 }
-.concept-preview {background:#0b0910;border-color:#34323e}
+.concept-preview {background:#08060d;border-color:#332e40}
 .contact-box {
-  background:radial-gradient(ellipse at 100% 0,#493f821f,transparent 62%),#0c0b11;
+  background:radial-gradient(ellipse at 100% 0,#422b8c1f,transparent 62%),#0c0b11;
 }
 .nav-link,.benefit-line,.portfolio-link,.project-cta,
 .contact-email a,.social-link {color:#d5d3d9}
 .primary-button,.header-contact,.showcase-tabs button.action-button[aria-pressed=true] {
-  background:linear-gradient(120deg,#7053a5,#3d2c6a);
-  border-color:#6c5baa;
+  background:linear-gradient(120deg,#6d28d9,#371973);
+  border-color:#6443b6;
   color:#fff;
 }
-.primary-button:focus-visible,.header-contact:focus-visible {background:#513e8b;outline-color:#988dd0}
-.showcase-tabs button.action-button {background:#111018;color:#d5d3d9;border-color:#34323e}
-.company-visual img {background:#0b0910;border-color:#34323e}
+.primary-button:focus-visible,.header-contact:focus-visible {background:#492797;outline-color:#9179da}
+.showcase-tabs button.action-button {background:#111018;color:#d5d3d9;border-color:#332e40}
+.company-visual img {background:#08060d;border-color:#332e40}
 @media(hover:hover) and (pointer:fine) {
   .primary-button:hover,.header-contact:hover,
   .showcase-tabs button.action-button:hover {
-    background:linear-gradient(120deg,#8065b5,#4d3a83);
-    border-color:#8176c2;color:#fff;
+    background:linear-gradient(120deg,#7c3aed,#46248e);
+    border-color:#795fcd;color:#fff;
   }
-  .service-card:hover,.meet-highlights article:hover {border-color:#574d85}
+  .service-card:hover,.meet-highlights article:hover {border-color:#513c8d}
 }
 @media(forced-colors:active) {
   .hero h1 span {color:CanvasText;-webkit-text-fill-color:CanvasText}
@@ -211,8 +211,8 @@ header {border-bottom-color:#a7a5aa18}
 /* Institutional hero: the three solution areas replace the duplicated site demo. */
 .hero-brand-panel {
   position:relative;isolation:isolate;min-width:0;overflow:hidden;
-  border:1px solid #34323e;border-radius:20px;
-  background:radial-gradient(ellipse at 100% 0,#34305926,transparent 65%),#0a090f;
+  border:1px solid #332e40;border-radius:20px;
+  background:radial-gradient(ellipse at 100% 0,#30245f26,transparent 65%),#0a090f;
   box-shadow:0 24px 64px #0005;
 }
 .hero-brand-curves {
@@ -227,21 +227,21 @@ header {border-bottom-color:#a7a5aa18}
 .hero-brand-heading {font-size:clamp(1.5rem,2.2vw,1.9rem);letter-spacing:-.035em;line-height:1.3;margin:32px 0 24px;color:#f3f3f5}
 .hero-brand-heading strong {font-weight:500;color:#bbb9c1}
 .hero-pillars {list-style:none;padding:0;margin:0}
-.hero-pillars li {border-top:1px solid #a2a1af26}
+.hero-pillars li {border-top:1px solid #a19db126}
 .hero-pillars a {
   display:grid;grid-template-columns:22px minmax(0,1fr) 18px;
   align-items:center;gap:14px;padding:20px 4px;min-height:80px;
   border-radius:4px;transition:background-color .2s ease;
 }
-.pillar-number {font-size:11px;letter-spacing:.08em;color:#9e92c7}
+.pillar-number {font-size:11px;letter-spacing:.08em;color:#9982cf}
 .hero-pillars strong {display:block;font-size:17px;font-weight:600;line-height:1.4;color:#f3f3f5}
 .hero-pillars small {display:block;margin-top:5px;font-size:12px;line-height:1.6;color:#bbb9c1}
-.hero-pillars svg {color:#9f94cc}
-.hero-brand-footer {border-top:1px solid #a2a1af26;padding-top:20px;margin:0;font-size:11px;line-height:1.7;color:#9b99a3}
+.hero-pillars svg {color:#9983d4}
+.hero-brand-footer {border-top:1px solid #a19db126;padding-top:20px;margin:0;font-size:11px;line-height:1.7;color:#9a96a5}
 .service-card[id] {scroll-margin-top:32px}
 @media(hover:hover) and (pointer:fine) {
-  .hero-pillars a:hover {background:#7053a514}
-  .hero-pillars a:hover strong {color:#cdc4ef}
+  .hero-pillars a:hover {background:#6d28d914}
+  .hero-pillars a:hover strong {color:#c9b7f5}
 }
 @media(max-width:1000px) {
   .hero-brand-content {padding:26px}

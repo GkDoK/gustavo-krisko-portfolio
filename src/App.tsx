@@ -27,8 +27,8 @@ function Hero() {
     <aside className="hero-brand-panel" aria-labelledby="hero-solutions-title">
       <svg className="hero-brand-curves" viewBox="0 0 600 400" fill="none" aria-hidden="true" focusable="false">
         <defs>
-          <linearGradient id="brand-curve-edge" x1="70" y1="350" x2="560" y2="20" gradientUnits="userSpaceOnUse"><stop stopColor="#7053a5" stopOpacity="0"/><stop offset=".55" stopColor="#9d8ac7"/><stop offset=".78" stopColor="#d8c8f4"/><stop offset="1" stopColor="#7053a5" stopOpacity=".15"/></linearGradient>
-          <linearGradient id="brand-curve-fill" x1="180" y1="360" x2="500" y2="30" gradientUnits="userSpaceOnUse"><stop stopColor="#7053a5" stopOpacity="0"/><stop offset=".75" stopColor="#7053a5" stopOpacity=".22"/><stop offset="1" stopColor="#0b0910" stopOpacity="0"/></linearGradient>
+          <linearGradient id="brand-curve-edge" x1="70" y1="350" x2="560" y2="20" gradientUnits="userSpaceOnUse"><stop stopColor="#6d28d9" stopOpacity="0"/><stop offset=".55" stopColor="#8b5cf6"/><stop offset=".78" stopColor="#c4a5ff"/><stop offset="1" stopColor="#6d28d9" stopOpacity=".15"/></linearGradient>
+          <linearGradient id="brand-curve-fill" x1="180" y1="360" x2="500" y2="30" gradientUnits="userSpaceOnUse"><stop stopColor="#6d28d9" stopOpacity="0"/><stop offset=".75" stopColor="#6d28d9" stopOpacity=".22"/><stop offset="1" stopColor="#08060d" stopOpacity="0"/></linearGradient>
         </defs>
         <path d="M80 400C240 170 400 60 620 10V400Z" fill="url(#brand-curve-fill)"/>
         <path d="M80 400C240 170 400 60 620 10" stroke="url(#brand-curve-edge)" strokeWidth="1.5"/>
