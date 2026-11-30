@@ -27,8 +27,8 @@ function Hero() {
     <aside className="hero-brand-panel" aria-labelledby="hero-solutions-title">
       <svg className="hero-brand-curves" viewBox="0 0 600 400" fill="none" aria-hidden="true" focusable="false">
         <defs>
-          <linearGradient id="brand-curve-edge" x1="70" y1="350" x2="560" y2="20" gradientUnits="userSpaceOnUse"><stop stopColor="#155db8" stopOpacity="0"/><stop offset=".55" stopColor="#176ec5"/><stop offset=".78" stopColor="#72d2ff"/><stop offset="1" stopColor="#155db8" stopOpacity=".15"/></linearGradient>
-          <linearGradient id="brand-curve-fill" x1="180" y1="360" x2="500" y2="30" gradientUnits="userSpaceOnUse"><stop stopColor="#155db8" stopOpacity="0"/><stop offset=".75" stopColor="#155db8" stopOpacity=".22"/><stop offset="1" stopColor="#03090f" stopOpacity="0"/></linearGradient>
+          <linearGradient id="brand-curve-edge" x1="70" y1="350" x2="560" y2="20" gradientUnits="userSpaceOnUse"><stop stopColor="#7053a5" stopOpacity="0"/><stop offset=".55" stopColor="#9d8ac7"/><stop offset=".78" stopColor="#d8c8f4"/><stop offset="1" stopColor="#7053a5" stopOpacity=".15"/></linearGradient>
+          <linearGradient id="brand-curve-fill" x1="180" y1="360" x2="500" y2="30" gradientUnits="userSpaceOnUse"><stop stopColor="#7053a5" stopOpacity="0"/><stop offset=".75" stopColor="#7053a5" stopOpacity=".22"/><stop offset="1" stopColor="#0b0910" stopOpacity="0"/></linearGradient>
         </defs>
         <path d="M80 400C240 170 400 60 620 10V400Z" fill="url(#brand-curve-fill)"/>
         <path d="M80 400C240 170 400 60 620 10" stroke="url(#brand-curve-edge)" strokeWidth="1.5"/>
@@ -152,7 +152,7 @@ function AboutPage() {
         <p>Atuamos em três frentes que se complementam: automações de rotinas empresariais, ampliação da presença em mídias digitais comerciais e corporativas, e criação de sites responsivos. Cada projeto parte de uma necessidade concreta do negócio, com escopo e objetivos alinhados antes do desenvolvimento.</p>
       </div>
       <figure className="company-visual">
-        <img src="/images/kriskovisual.webp" width="738" height="246" alt="Identidade visual da KRISKO: Tecnologia que conecta ideias a resultados, com ondas de luz azul sobre fundo preto." decoding="async" />
+        <img src="/images/krisko-visual-violet.svg" width="738" height="246" alt="Identidade visual da KRISKO: Tecnologia que conecta ideias a resultados, com ondas de luz violeta sobre fundo preto." decoding="async" />
         <figcaption>KRISKO · Tecnologia e Soluções</figcaption>
       </figure>
       </div>
