@@ -261,3 +261,45 @@ header {border-bottom-color:#a7a5aa18}
   .hero-brand-curves {display:none}
   .hero-brand-panel,.hero-pillars li,.hero-brand-footer {border-color:CanvasText}
 }
+
+.new-site{max-width:1440px;margin:auto;padding:0 clamp(20px,6vw,88px);color:#faf8ff;overflow:hidden}
+body{background:#08060d}
+.new-header,.new-footer{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:26px 0;border-bottom:1px solid #ffffff16}
+.new-header nav{display:flex;gap:30px;align-items:center}
+.new-header nav a{color:#bdb7c9;font-size:15px;text-decoration:none}
+.new-header nav a[aria-current=page]{color:#c49aff;border-bottom:2px solid #a66aff;padding-bottom:8px}
+.new-site .action-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(110deg,#823cf4,#5421c7);color:white;border:1px solid #ad79ff70;border-radius:8px;padding:14px 22px;font-weight:600;text-decoration:none;box-shadow:0 8px 32px #6d28d92b}
+.new-hero{position:relative;isolation:isolate;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;min-height:490px;padding:65px 0;gap:24px}
+.new-hero>div:first-child{z-index:1}
+.new-site h1{font-size:clamp(42px,5.5vw,82px);line-height:1.04;letter-spacing:-.055em;margin:20px 0;font-weight:750}
+.new-site h1 em{font-style:normal;color:#b58aff}
+.new-hero p:not(.eyebrow),.new-contact p:not(.eyebrow){color:#c1bacd;font-size:18px;line-height:1.7;max-width:560px;margin:20px 0 30px}
+.new-site .eyebrow{color:#b68aff;letter-spacing:.16em;font-size:12px;font-weight:700}
+.violet-art{position:relative;min-width:0;filter:drop-shadow(0 0 38px #6d28d977)}
+.violet-art svg{width:100%;height:auto;overflow:visible}
+.violet-art img{position:absolute;width:44%;left:24%;top:24%;filter:drop-shadow(0 0 22px #bd85ff)}
+.new-actions{display:flex;gap:14px;flex-wrap:wrap}
+.new-outline{display:inline-flex;align-items:center;padding:14px 22px;border:1px solid #8760b8;border-radius:8px;color:white;text-decoration:none}
+.new-section{padding:30px 0 60px}
+.new-site h2{font-size:clamp(25px,3vw,42px);line-height:1.15;letter-spacing:-.035em;margin:12px 0 24px}
+.new-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.new-grid article,.new-form,.contact-list>*{background:linear-gradient(145deg,#171023,#0d0a13);border:1px solid #7950ad55;border-radius:14px;padding:28px;box-shadow:inset 0 1px 0 #ffffff08}
+.new-grid article h3{font-size:21px;margin:16px 0 10px}
+.new-grid article p{color:#bcb4c9;line-height:1.6}
+.new-grid article a{display:inline-flex;align-items:center;gap:8px;color:#c59aff;margin-top:20px;text-decoration:none}
+.tile-icon{display:grid;place-items:center;width:48px;height:48px;background:#792ee52b;border:1px solid #a66aff66;border-radius:12px;color:#c99bff;font-size:26px}
+.new-cta{padding:38px;margin:20px 0 65px;border:1px solid #8653ca77;border-radius:16px;background:radial-gradient(ellipse at right,#4c218b,#130c20 70%)}
+.new-contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(25px,6vw,90px);padding:70px 0}
+.contact-list{display:grid;gap:14px}
+.contact-list>*{display:grid;gap:8px;padding:20px;text-decoration:none;color:#fff;overflow-wrap:anywhere}
+.contact-list span{color:#c3b8d2}
+.new-form{display:grid;gap:18px;align-content:start}
+.new-form h2{font-size:27px;margin:0 0 10px}
+.new-form label{display:grid;gap:8px;color:#e4dced;font-size:14px}
+.new-form input,.new-form textarea{width:100%;background:#090710;color:#fff;border:1px solid #654987;border-radius:7px;padding:13px;font:inherit}
+.new-form textarea{resize:vertical}
+.new-site :focus-visible{outline:2px solid #d4adff;outline-offset:4px}
+.new-footer{border-top:1px solid #ffffff16;border-bottom:0;color:#aaa1b7;font-size:14px;flex-wrap:wrap}
+.new-footer a{color:#d1b0ff;text-decoration:none}
+.new-site .projects,.new-site .process{padding-inline:0}
+@media(max-width:800px){.new-header{flex-wrap:wrap;gap:15px}.new-header nav{order:3;width:100%;justify-content:space-between;gap:10px}.new-header .action-button{padding:10px 12px;font-size:13px}.new-hero,.new-contact{grid-template-columns:1fr;padding:40px 0;min-height:0}.violet-art{max-width:420px;margin:auto}.new-grid{grid-template-columns:1fr}.new-footer{gap:16px}.new-form{padding:20px}}
