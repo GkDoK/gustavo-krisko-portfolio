@@ -1,0 +1,210 @@
+:root {
+  font-size: clamp(.85px, .078125vw, 1.5px);
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f8f7fa;
+  background: #09060e;
+}
+
+body { margin: 0; min-width: 0; background: #09060e; font-size: 16rem; }
+.kr-site { position: relative; isolation: isolate; min-height: 100vh; overflow: clip; background: #09060e; }
+.kr-site main { position: relative; }
+.kr-site h1, .kr-site h2, .kr-site p { margin: 0; }
+.kr-site h1 { color: #fcfbfd; font-weight: 750; letter-spacing: -.042em; line-height: 1.01; }
+.kr-site em { color: #9251ee; font-style: normal; }
+.kr-site a:focus-visible, .kr-site button:focus-visible { outline: 2px solid #c092ff; outline-offset: 3px; }
+.kr-site svg { width: 16rem; height: 16rem; flex: none; }
+.kr-header {
+  width: 1090rem; height: 62rem; margin: auto; position: relative; z-index: 2;
+  display: flex; justify-content: space-between; align-items: flex-start; padding-top: 14rem;
+  border: 0;
+}
+.kr-brand { display: inline-flex; align-items: center; gap: 10rem; font-size: 24rem; font-weight: 750; letter-spacing: 1.3rem; line-height: 34rem; white-space: nowrap; }
+.kr-brand img { width: 35rem; height: 32rem; object-fit: contain; }
+.kr-header nav { position: absolute; left: 50%; transform: translateX(-50%); display: flex; gap: 43rem; font-size: 14rem; padding-top: 7rem; }
+.kr-header nav a { position: relative; padding-bottom: 7rem; white-space: nowrap; }
+.kr-header nav a[aria-current]::after { content: ''; position: absolute; height: 1rem; inset: auto 0 0; background: #a650f1; }
+.kr-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10rem;
+  min-height: 42rem; padding: 0 24rem; border: 1px solid #a367f02b; border-radius: 11rem;
+  background: linear-gradient(105deg, #7838ea, #6027bc); color: #fff;
+  font: inherit; font-size: 13rem; font-weight: 600; text-align: center; cursor: pointer;
+}
+.kr-button:hover { filter: brightness(1.14); }
+.kr-header > .kr-button { min-height: 34rem; padding-inline: 15rem; border-radius: 9rem; }
+.kr-header > .kr-button svg { width: 13rem; height: 13rem; }
+.kr-outline { background: #0b0712aa; border-color: #745597; }
+.kr-intro, .kr-features, .kr-mission, .kr-contact, .kr-footer { width: 1072rem; margin-inline: auto; }
+.kr-intro, .kr-features, .kr-services, .kr-banner, .kr-mission, .kr-footer { position: relative; }
+.kr-eyebrow { display: flex; align-items: center; gap: 15rem; font-size: 13rem; line-height: 17rem; letter-spacing: 4.8rem; text-transform: uppercase; color: #d2cad8; }
+.kr-eyebrow::after { content: ''; width: 31rem; height: 1rem; background: #8650b0; }
+.kr-site h1 { margin-top: 13rem; }
+.kr-description { font-size: 18rem; line-height: 23rem; color: #c8c3cc; }
+.kr-site .kr-description { margin-top: 14rem; }
+.kr-actions { display: flex; align-items: center; gap: 24rem; margin-top: 24rem; }
+.kr-home-art, .kr-solutions-art, .kr-about-art, .kr-page-contato::before,
+.kr-page-inicio::before, .kr-page-solucoes::before, .kr-page-quem-somos::before { pointer-events: none; }
+.kr-page-inicio::before, .kr-page-solucoes::before, .kr-page-quem-somos::before, .kr-page-contato::before {
+  content: ''; position: absolute; z-index: -1; top: 0; left: 50%; transform: translateX(-50%); width: 1280rem; height: 720rem; background-repeat: no-repeat;
+}
+.kr-page-inicio::before { background-image: url('/images/redesign/home-ribbon.webp'); background-size: 280rem 170rem; background-position: left bottom; }
+.kr-page-solucoes::before { background-image: url('/images/redesign/solutions-edge.webp'); background-size: 295rem 149rem; background-position: left bottom; }
+.kr-page-quem-somos::before { background-image: url('/images/redesign/about-edge.webp'); background-size: 104rem 214rem; background-position: left bottom; }
+.kr-page-contato::before { background-image: url('/images/redesign/contact-top.webp'), url('/images/redesign/contact-edge.webp'); background-size: 462rem 305rem, 193rem 320rem; background-position: right top, left bottom; }
+.kr-home-art, .kr-solutions-art, .kr-about-art {
+  position: absolute; z-index: -1; top: -62rem; right: calc(50% - 640rem);
+  background-size: 100% 100%; background-repeat: no-repeat;
+  mask-image: linear-gradient(to right, transparent, #000 12%), linear-gradient(#000 87%, transparent);
+  mask-composite: intersect;
+}
+.kr-home-art { width: 740rem; height: 554rem; background-image: url('/images/redesign/home-monogram.webp'); }
+.kr-solutions-art { width: 690rem; height: 310rem; background-image: url('/images/redesign/solutions-waves.webp'); }
+.kr-about-art { width: 672rem; height: 397rem; background-image: url('/images/redesign/about-pedestal.webp'); }
+.kr-home .kr-intro { padding-top: 47rem; }
+.kr-home h1 { font-size: 58rem; }
+.kr-home .kr-button { min-height: 45rem; }
+.kr-home .kr-actions { margin-top: 25rem; }
+.kr-features { display: grid; grid-template-columns: 344rem 394rem 1fr; }
+.kr-home .kr-features { margin-top: 90rem; padding-bottom: 60rem; }
+.kr-features article { display: flex; align-items: flex-start; gap: 25rem; }
+.kr-features article + article { border-left: 1px solid #7c679641; padding-left: 46rem; }
+.kr-features h2 { font-size: 21rem; line-height: 25rem; letter-spacing: -.02em; }
+.kr-features p { margin-top: 6rem; font-size: 14rem; line-height: 20rem; color: #ccc7d1; }
+.kr-icon { width: 55rem; height: 50rem; display: grid; place-items: center; flex: none; border-radius: 13rem; background: linear-gradient(145deg, #321447, #191020); border: 1px solid #8d4fbb26; }
+.kr-icon img { display: block; width: 38rem; height: 38rem; object-fit: contain; }
+.kr-home .kr-icon { width: 45rem; height: 43rem; border: 0; background: transparent; }
+.kr-home .kr-icon img { width: 53rem; height: 53rem; }
+.kr-solutions .kr-intro { width: 1080rem; padding-top: 28rem; }
+.kr-solutions h1 { font-size: 51rem; margin-top: 12rem; }
+.kr-services { width: 1114rem; margin: 30rem auto 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12rem 15rem; }
+.kr-card { display: flex; align-items: flex-start; min-width: 0; position: relative; gap: 18rem; padding: 13rem 20rem; border: 1px solid #74578d63; border-radius: 15rem; background: linear-gradient(155deg, #21132d91, #110c18b8); }
+.kr-card:hover { border-color: #b472e6; }
+.kr-card > svg { position: absolute; top: 16rem; right: 16rem; }
+.kr-services .kr-card { min-height: 122rem; align-items: center; padding-right: 28rem; }
+.kr-services .kr-card .kr-icon { align-self: flex-start; }
+.kr-card h2 { font-size: 17rem; line-height: 20rem; letter-spacing: -.022em; }
+.kr-card p { margin-top: 8rem; font-size: 13rem; line-height: 18rem; color: #c6becd; }
+.kr-banner { width: 1146rem; min-height: 98rem; margin: 28rem auto; padding: 14rem 30rem; display: flex; align-items: center; gap: 27rem; border: 1px solid #734498a3; border-radius: 16rem; background: linear-gradient(110deg, #281639cb, #140d1cd1 36%, #211330bc); }
+.kr-banner-mark { display: flex; align-items: center; width: 91rem; height: 55rem; border-right: 1px solid #75539570; flex: none; }
+.kr-banner-mark img { width: 62rem; height: 55rem; padding: 8rem 12rem; object-fit: contain; border-radius: 10rem; background: #12091c; }
+.kr-banner h2 { font-size: 21rem; line-height: 25rem; letter-spacing: -.024em; }
+.kr-banner p { margin-top: 3rem; font-size: 15rem; color: #c8bfce; }
+.kr-banner .kr-button { min-width: 227rem; margin-left: auto; }
+.kr-about .kr-intro { padding-top: 27rem; }
+.kr-about h1 { font-size: 46rem; margin-top: 12rem; }
+.kr-about .kr-description { font-size: 17rem; line-height: 21rem; }
+.kr-about .kr-actions { margin-top: 21rem; }
+.kr-about .kr-features { margin-top: 58rem; grid-template-columns: 345rem 382rem 1fr; }
+.kr-about .kr-features article { gap: 23rem; }
+.kr-about .kr-features article + article { padding-left: 43rem; }
+.kr-about .kr-features h2 { font-size: 19rem; line-height: 23rem; }
+.kr-about .kr-features p { max-width: 239rem; margin-top: 3rem; font-size: 14rem; line-height: 19rem; }
+.kr-about .kr-icon { width: 59rem; height: 48rem; }
+.kr-mission { width: 1072rem; display: grid; grid-template-columns: 460rem 1fr; gap: 62rem; align-items: center; margin-top: 45rem; padding-bottom: 28rem; }
+.kr-mission > img { width: 100%; height: 178rem; object-fit: cover; border-radius: 14rem; border: 1px solid #6d48895e; }
+.kr-mission h2 { margin-top: 14rem; font-size: 32rem; line-height: 1.17; font-weight: 400; letter-spacing: -.026em; }
+.kr-mission h2 em { font-weight: 700; }
+.kr-contact { width: 1092rem; display: grid; grid-template-columns: 490rem 1fr; gap: 47rem; padding-top: 32rem; margin-left: calc(50% - 536rem); }
+.kr-contact .kr-intro { width: auto; }
+.kr-contact h1 { font-size: 49rem; margin-top: 12rem; white-space: nowrap; }
+.kr-contact .kr-description { margin-top: 13rem; }
+.kr-contact-list { display: grid; gap: 9rem; margin-top: 22rem; }
+.kr-contact-list .kr-card { min-height: 74rem; align-items: center; padding-block: 10rem; gap: 23rem; border-radius: 12rem; }
+.kr-contact-list .kr-card h2 { font-size: 18rem; }
+.kr-contact-list .kr-card p { margin-top: 3rem; font-size: 14rem; }
+.kr-form { align-self: start; margin-top: 31rem; min-width: 0; padding: 22rem 27rem 23rem; border: 1px solid #784b9ba0; border-radius: 15rem; background: radial-gradient(ellipse at 67% 0%, #2b1548ad, #130d1bbd 55%); }
+.kr-form h2 { margin-left: 4rem; font-size: 27rem; line-height: 35rem; letter-spacing: -.027em; }
+.kr-form > p { margin: 4rem 4rem 22rem; font-size: 16rem; color: #d2cbd6; line-height: 21rem; }
+.kr-form-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 11rem 12rem; }
+.kr-form label { min-width: 0; display: flex; position: relative; }
+.kr-form label svg { position: absolute; left: 16rem; top: 13rem; color: #b075e3; }
+.kr-form .kr-full { grid-column: 1 / -1; }
+.kr-form input, .kr-form textarea { width: 100%; min-width: 0; border: 1px solid #6d4f8b9e; border-radius: 11rem; background: #1710208c; color: #fff; padding: 12rem 12rem 12rem 44rem; font: inherit; font-size: 13rem; }
+.kr-form input { height: 44rem; }
+.kr-form textarea { min-height: 110rem; resize: vertical; }
+.kr-form input::placeholder, .kr-form textarea::placeholder { color: #d2cbd6; opacity: 1; }
+.kr-form .kr-button { width: 100%; min-height: 44rem; margin-top: 22rem; font-size: 16rem; }
+.kr-footer { width: 1092rem; margin: 44rem 0 0 calc(50% - 536rem); padding: 28rem 0 24rem; display: flex; align-items: center; gap: 47rem; border-top: 1px solid #a25bea; }
+.kr-footer p { padding-left: 35rem; border-left: 1px solid #a68cbb55; font-size: 14rem; line-height: 20rem; color: #d0c6d4; }
+.kr-footer > a:last-child { margin-left: auto; width: 38rem; height: 38rem; display: grid; place-items: center; border: 1px solid #76558a97; border-radius: 10rem; }
+.kr-footer > a:last-child svg { width: 19rem; height: 19rem; }
+
+@media (max-width: 1023px) {
+  :root { font-size: 1px; }
+  .kr-header, .kr-intro, .kr-features, .kr-mission, .kr-contact, .kr-footer, .kr-services, .kr-banner,
+  .kr-solutions .kr-intro { width: min(calc(100% - 56px), 880px); margin-inline: auto; }
+  .kr-contact .kr-intro { width: 100%; }
+  .kr-desktop-break { display: none; }
+  .kr-intro .kr-description { max-width: 470px; }
+  .kr-home-art, .kr-solutions-art, .kr-about-art { right: 0; opacity: .64; width: 63vw; height: auto; aspect-ratio: 740/554; }
+  .kr-solutions-art { aspect-ratio: 690/310; }
+  .kr-about-art { aspect-ratio: 672/397; }
+  .kr-features, .kr-about .kr-features { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; }
+  .kr-features article, .kr-about .kr-features article { gap: 12px; }
+  .kr-features article + article, .kr-about .kr-features article + article { padding-left: 14px; }
+  .kr-mission { grid-template-columns: 43% 1fr; gap: 26px; }
+  .kr-mission h2 { font-size: 27px; }
+  .kr-services { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .kr-contact { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 22px; }
+  .kr-contact h1 { white-space: normal; font-size: clamp(32px,5vw,49px); }
+  .kr-form { padding-inline: 16px; }
+}
+@media (max-width: 640px) {
+  .kr-header, .kr-intro, .kr-features, .kr-mission, .kr-contact, .kr-footer, .kr-services, .kr-banner,
+  .kr-solutions .kr-intro { width: calc(100% - 40px); }
+  .kr-header { height: 94px; align-items: flex-start; }
+  .kr-header nav { inset: 56px 0 auto; transform: none; justify-content: space-between; gap: 5px; padding-top: 0; }
+  .kr-brand { font-size: 20px; gap: 7px; }
+  .kr-brand img { width: 29px; height: 27px; }
+  .kr-header > .kr-button { padding-inline: 10px; font-size: 12px; }
+  .kr-home .kr-intro, .kr-about .kr-intro, .kr-solutions .kr-intro, .kr-contact { padding-top: 20px; }
+  .kr-site h1 { font-size: clamp(34px,9vw,49px); }
+  .kr-description { font-size: 16px; line-height: 1.42; }
+  .kr-home-art, .kr-about-art { position: relative; inset: auto; width: 100%; margin-left: auto; opacity: 1; }
+  .kr-home, .kr-about { display: flex; flex-direction: column; }
+  .kr-home .kr-intro, .kr-about .kr-intro { order: -1; }
+  .kr-actions { gap: 10px; flex-wrap: wrap; }
+  .kr-actions .kr-button { padding-inline: 13px; }
+  .kr-home .kr-features, .kr-about .kr-features, .kr-mission { margin-top: 16px; }
+  .kr-features, .kr-about .kr-features, .kr-mission, .kr-services, .kr-contact { grid-template-columns: 1fr; }
+  .kr-features article + article, .kr-about .kr-features article + article { border-left: 0; border-top: 1px solid #7c679641; padding: 15px 0 0; }
+  .kr-services .kr-card { min-height: 100px; }
+  .kr-banner { align-items: flex-start; flex-wrap: wrap; gap: 14px; padding: 18px; }
+  .kr-banner-mark { border-right: 0; width: 62px; }
+  .kr-banner .kr-button { margin-left: 0; }
+  .kr-contact-list { margin-top: 18px; }
+  .kr-form { margin-top: 0; }
+  .kr-form-fields { gap: 9px; }
+  .kr-form input, .kr-form textarea { padding-left: 31px; }
+  .kr-form label svg { left: 9px; }
+  .kr-footer { flex-wrap: wrap; gap: 13px; margin-top: 28px; }
+  .kr-footer p { padding-left: 0; border-left: 0; order: 1; width: 100%; }
+}
+
+.kr-features h2, .kr-card h2, .kr-banner h2, .kr-form h2 { font-weight: 700; }
+.kr-contact .kr-intro { width: 100%; margin-inline: 0; }
+.kr-home .kr-features p { margin-top: 7rem; }
+
+@media (min-width: 1024px) {
+  .kr-header nav { left: calc(50% + 12rem); }
+  .kr-site h1 { width: max-content; transform: scaleX(1.12); transform-origin: left center; }
+  .kr-home .kr-intro, .kr-home .kr-features, .kr-about .kr-features {
+    width: 1100rem; margin-left: calc(50% - 538rem);
+  }
+  .kr-home .kr-features { grid-template-columns: 346rem 394rem 1fr; margin-top: 92rem; }
+  .kr-home .kr-features article { gap: 28rem; }
+  .kr-home .kr-features article + article { padding-left: 48rem; }
+  .kr-home .kr-features p { font-size: 13.5rem; }
+  .kr-home .kr-actions { margin-top: 28rem; }
+  .kr-home .kr-actions > .kr-button { padding-inline: 16rem; white-space: nowrap; }
+  .kr-home .kr-actions > :first-child { width: 235rem; }
+  .kr-home .kr-actions > :last-child { width: 206rem; }
+  .kr-solutions .kr-services { margin-top: 25rem; }
+  .kr-solutions .kr-banner { margin-top: 30rem; }
+  .kr-about .kr-features { margin-top: 54rem; grid-template-columns: 347rem 382rem 1fr; }
+  .kr-about .kr-features p { max-width: none; font-size: 13.5rem; }
+  .kr-mission { margin-top: 45rem; }
+  .kr-mission h2 { letter-spacing: -.035em; }
+  .kr-contact { gap: 48rem; }
+  .kr-contact-list { margin-top: 18rem; }
+  .kr-form { padding-bottom: 27rem; }
+}
